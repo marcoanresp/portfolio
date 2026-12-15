@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marco Antonio — Projetos</title>
+  <meta name="description" content="Página pessoal com meus projetos: sites, jogos e mais.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== MENU ===== -->
+  <header class="nav">
+    <a href="#inicio" class="nav__logo">~/seu-nome</a>
+    <button class="nav__toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav__links">
+      <a href="#sobre">./sobre</a>
+      <a href="#projetos">./projetos</a>
+      <a href="#redes">./redes</a>
+      <a href="#contato">./contato</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== INÍCIO ===== -->
+    <section id="inicio" class="hero">
+      <div class="terminal">
+        <div class="terminal__bar">
+          <span></span><span></span><span></span>
+          <p>bash — marco-antonio@portfolio</p>
+        </div>
+        <div class="terminal__body">
+          <p><span class="prompt">$</span> whoami</p>
+          <h1 class="hero__name" data-typed>Marco Antonio</h1>
+          <p><span class="prompt">$</span> cat cargo.txt</p>
+          <p class="hero__role">Estudante de Sistemas de Informação · UFLA</p>
+          <p><span class="prompt">$</span> echo $DESCRICAO</p>
+          <p class="muted">Sou um estudante universitário em busta de oportunidades na área. Fiz este site para mostrar meus projetos pessoais.</p>
+          <p><span class="prompt">$</span> <span class="cursor">_</span></p>
+        </div>
+      </div>
+      <div class="hero__actions">
+        <a href="#projetos" class="btn btn--primary">ver projetos</a>
+        <a href="#contato" class="btn">falar comigo</a>
+      </div>
+    </section>
+
+    <!-- ===== SOBRE ===== -->
+    <section id="sobre" class="section">
+      <h2 class="section__title"><span class="hash">#</span> sobre</h2>
+      <div class="about">
+        <img class="about__photo" src="foto.png" alt="Sua foto">
+        <div>
+          <p>Curso sistemas de informação na Universiade Federal de Lavras. Moro em Lavras, MG</p>
+          <p>Estou desenvolvendo projetos por conta própria, e irei mostrá-los aqui. Meu objetivo </p>
+          <h3 class="subtitle">// tecnologias</h3>
+          <ul class="tags">
+            <li>Python</li>
+            <li>Django</li>
+            <li>C++</li>
+            <li>Uso de IAS (GPT, Caude e Gemini)</li>
+            <li>Cloudflare</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROJETOS ===== -->
+    <section id="projetos" class="section">
+      <h2 class="section__title"><span class="hash">#</span> projetos</h2>
+
+      <!-- Filtros: o valor de data-filter deve bater com data-categoria dos cards -->
+      <div class="filters">
+        <button class="filter is-active" data-filter="todos">--todos</button>
+        <button class="filter" data-filter="site">--sites</button>
+        <button class="filter" data-filter="jogo">--jogos</button>
+      </div>
+
+      <div class="projects">
+        <!-- Copie um <article> inteiro para adicionar um novo projeto -->
+        <article class="card" data-categoria="site">
+          <img class="card__img" src="/og-image.png" alt="Imagem do projeto">
+          <div class="card__body">
+            <span class="card__type">site</span>
+            <h3>Litdle</h3>
+            <p>Jogo de adivinhação doário com tema "Literatura Clássica"</p>
+            <ul class="tags tags--small"><li>HTML</li><li>CSS</li></ul>
+            <div class="card__links">
+              <a href="https://litdle.com/" target="_blank" rel="noopener">[ link ]</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-categoria="site">
+          <img class="card__img" src="https://placehold.co/600x340/0d1117/39d353?text=projeto" alt="Imagem do projeto">
+          <div class="card__body">
+            <span class="card__type">site</span>
+            <h3>IAN - Em desenvolvimento</h3>
+            <p>Site em desenvolvimento. Novidades em breve...</p>
+            <ul class="tags tags--small"><li>HTML</li><li>CSS</li></ul>
+            <div class="card__links">
+              <a href="#" target="_blank" rel="noopener">[ demo ]</a>
+              <a href="#" target="_blank" rel="noopener">[ código ]</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-categoria="jogo">
+          <img class="card__img" src="https://placehold.co/600x340/0d1117/39d353?text=jogo" alt="Imagem do projeto">
+          <div class="card__body">
+            <span class="card__type">jogo</span>
+            <h3>Jogo em desenvolvimento</h3>
+            <p>Novidades em breve..</p>
+            <ul class="tags tags--small"><li>Engine</li><li>Linguagem</li></ul>
+            <div class="card__links">
+              <a href="#" target="_blank" rel="noopener">[ jogar ]</a>
+              <a href="#" target="_blank" rel="noopener">[ código ]</a>
+            </div>
+          </div>
+        </article>
+
+
+
+
+
+    <!-- ===== REDES SOCIAIS ===== -->
+    <section id="redes" class="section">
+      <h2 class="section__title"><span class="hash">#</span> redes</h2>
+      <ul class="socials">
+        <li><a href="https://github.com/marcoanresp" target="_blank" rel="noopener"><span class="prompt">&gt;</span> github <span class="muted">/marcoanresp</span></a></li>
+        <li><a href="
+https://www.linkedin.com/in/marco-antonio-roquini-espudario/" target="_blank" rel="noopener"><span class="prompt">&gt;</span> linkedin <span class="muted">/in/marco-antonio-roquini-espudario</span></a></li>
+        <li><a href="https://www.youtube.com/@codexslatens" target="_blank" rel="noopener"><span class="prompt">&gt;</span> youtube <span class="muted">@codexslatens</span></a></li>
+      </ul>
+    </section>
+
+    <!-- ===== CONTATO ===== -->
+    <section id="contato" class="section">
+      <h2 class="section__title"><span class="hash">#</span> contato</h2>
+      <p>[Frase convidando para contato: aberto a estágio, freelas, colaborações...]</p>
+      <a class="btn btn--primary" href="mailto:marcoantre321@gmail.com">marcoantre321@gmail.com</a>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="ano"></span> Maroc Antonio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
